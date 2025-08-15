@@ -1,0 +1,145 @@
+Ajay Patel
+Backend Developer & DevOps Engineer
+ ajay@ajaypatel.live  https://ajaypatel.live  https://shorturl.at/LWbyJ  https://github.com/patelajay745
+
+Products/Projects
+
+Project Management API
+A full-featured backend system to manage projects, team members, tasks, and
+notes.
+ https://api.projectflow.us/
+
+June-2025
+
+Designed and implemented RESTful APIs for managing projects, tasks, members, and
+notes with role-based access.
+Implemented access token/refresh token authentication and rate limiting for public
+endpoints to enhance security.
+Built advanced aggregation pipelines using Mongoose to efficiently fetch nested
+project and task data.
+Integrated AWS S3 bucket to handle secure storage and retrieval of project images and
+documents.
+Used BullMQ + Redis to queue email notifications (e.g., project invites, task
+assignment), enabling fast, reliable, and retryable email workflows.
+Deployed using Docker containers on Google Cloud Run for scalable and reliable
+hosting.
+Integrate Socket.IO for real-time collaboration and live project updates.
+Typescript, Node.js, Express.js, MongoDB (Mongoose), Docker, Google Cloud Run, JWT
+
+CodeSummit
+April- 2025
+A backend system for solving DSA problems with support for JavaScript, Python,
+and Java.
+ https://codesummit.ca
+Built RESTful APIs for creating custom DSA sheets, tracking user progress, and
+submitting solutions.
+Integrated Socket.IO with Redis Pub/Sub to power a live leaderboard, updating user
+rankings in real time as problems are solved.
+Implemented long polling to support real-time code execution feedback in multiple
+languages.
+Designed a relational database schema in PostgreSQL to handle problems,
+submissions, and language metadata.
+Integrated user authentication and rate-limiting middleware for secure access control.
+Used Resend for transactional emails and Yup for robust backend validation logic.
+Nodejs, judge0, GCP, Github Actions, TypeScript, PostgreSQL, Resend, Yup, Docker, websocket, redis,
+pub/sub
+
+Experience
+
+Freelance
+Freelance Backend & DevOps Developer
+
+Dec 2023 – Present
+Remote
+
+Built full-stack personal projects with a strong backend focus (Node.js, TypeScript,
+MongoDB, PostgreSQL), deployed using Docker, Google Cloud Run, and AWS S3.
+Contributed to a CNCF open source project using Go, improving code quality and CI
+processes.
+Completed multiple certifications in Kubernetes cloud infrastructure, and DevOps
+practices.
+Designed and built scalable APIs with JWT-based auth, rate limiting, and background
+workers using BullMQ and Redis.
+Brossard App Design
+Android / Web Developer
+
+June 2021 – Dec 2022
+Montreal
+
+Built Gradis, a full-stack Android application for real-time academic grading using Java
+(Android) on the frontend and PHP/Laravel on the backend.
+Designed and implemented a REST API in Laravel to handle grading logic, student data,
+and teacher dashboards.
+Implemented real-time data syncing between Android clients and backend, ensuring
+up-to-date results and smooth user experience.
+Applied best practices in API security, session handling, and relational data modeling
+using MySQL.
+Freelance
+Freelance Developer
+
+July 2018 – May 2019
+India
+
+Built and deployed Android and web applications using Java, PHP, and JavaScript for
+local clients.
+Delivered tailored solutions based on client needs, managing full-cycle development
+and delivery.
+TeqCoder
+Android Developer
+
+Aug 2013 – Mar 2016
+India
+
+Developed production-grade Android applications including Taxi Ride, Online Exam
+Portal, and two e-commerce apps.
+Designed and implemented REST APIs and integrated with WordPress backends for
+scalable content and product management.
+
+Education
+
+Certifications
+
+Institut supérieur d’informatique ISI(Montréal)
+
+2019 - 2021
+Diploma in IT Project Management
+
+CSJM University, Kanpur, India
+
+2016 - 2018
+Masters(ME) of Computer Science
+
+IGNOU, Delhi, India
+
+2011 - 2013
+Bachelor(BE) of Computer Science
+
+B.S.Patel Polytechnic, Gujarat, India
+
+2007 - 2010
+Diploma in Computer Science
+
+AWS DevOps Engineer – Professional
+ Credly
+
+Dec 2023
+
+Certified Kubernetes Security Specialist(CKS)
+
+July 2024
+
+Certified Kubernetes Administrator(CKA)
+HashiCorp Terraform Associate (003)
+
+September 2023
+July 2023
+
+AWS Certified Developer
+
+October 2023
+
+Associate Google Cloud Engineer
+
+October 2023
+
+
